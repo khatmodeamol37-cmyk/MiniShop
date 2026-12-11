@@ -1,0 +1,33 @@
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Cart - MiniShop</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header class="navbar">
+        <a class="brand" href="index.html">MiniShop</a>
+        <nav>
+            <a href="index.html">Products</a>
+            <a href="orders.html">My Orders</a>
+        </nav>
+    </header>
+
+    <main class="container">
+        <h1>My Shopping Cart</h1>
+
+        <p id="message" role="status"></p>
+        <div id="cartItems" class="panel"></div>
+        <p id="total" class="total"></p>
+
+        <button id="checkoutButton">Place Order</button>
+    </main>
+
+    <script src="js/api.js"></script>
+    <script src="js/cart.js"></script>
+</body>
+</html>
+```

@@ -1,0 +1,2 @@
+order_id,status,created_at,product_id,product_name,quantity,price,item_total
+1,pending,2026-10-10 07:04:02.522114,1,Lenovo,1,40000.0,40000.0

@@ -1,0 +1,153 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    color: #202536;
+    background: #f6f7fb;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 18px;
+    padding: 18px 6%;
+    background: white;
+    border-bottom: 1px solid #e5e7eb;
+}
+
+.brand {
+    font-size: 24px;
+    font-weight: bold;
+    color: #3448c5;
+    text-decoration: none;
+}
+
+nav {
+    display: flex;
+    gap: 16px;
+    flex-wrap: wrap;
+}
+
+nav a {
+    text-decoration: none;
+    color: #333;
+}
+
+.container {
+    width: min(1100px, 90%);
+    margin: 35px auto;
+}
+
+.hero {
+    padding: 35px;
+    margin-bottom: 30px;
+    background: #e8ecff;
+    border-radius: 16px;
+}
+
+.hero h1 {
+    font-size: 36px;
+    margin: 10px 0;
+}
+
+.product-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 20px;
+}
+
+.product-card,
+.panel {
+    background: white;
+    padding: 20px;
+    border: 1px solid #e5e7eb;
+    border-radius: 12px;
+}
+
+.price {
+    font-size: 22px;
+    font-weight: bold;
+}
+
+button {
+    padding: 11px 16px;
+    color: white;
+    background: #3448c5;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+button:disabled {
+    background: #999;
+    cursor: not-allowed;
+}
+
+input {
+    display: block;
+    width: 100%;
+    padding: 12px;
+    margin: 8px 0 16px;
+    border: 1px solid #d1d5db;
+    border-radius: 8px;
+}
+
+.form-panel {
+    max-width: 450px;
+    margin: 40px auto;
+}
+
+.item-row {
+    display: flex;
+    justify-content: space-between;
+    gap: 15px;
+    align-items: center;
+    flex-wrap: wrap;
+    padding: 16px 0;
+    border-bottom: 1px solid #e5e7eb;
+}
+
+.total {
+    font-size: 22px;
+    font-weight: bold;
+    text-align: right;
+}
+
+@media (max-width: 600px) {
+    .hero h1 {
+        font-size: 28px;
+    }
+}
+
+.form-panel h1 {
+    margin-top: 0;
+}
+
+.form-panel label {
+    display: block;
+    font-weight: bold;
+}
+
+.actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.danger {
+    background: #b42318;
+}
+
+.status {
+    color: #3448c5;
+    font-weight: bold;
+}
+
+#message {
+    color: #3448c5;
+}
